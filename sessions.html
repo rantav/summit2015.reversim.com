@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sessions · Reversim Summit 2015</title>
+<meta name="description" content="The sessions of Reversim Summit 2015, with descriptions.">
+<link rel="canonical" href="https://summit2015.reversim.com/sessions.html">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="/">Reversim Summit 2015</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="agenda.html">Agenda</a></li><li><a href="sessions.html" aria-current=page>Sessions</a></li><li><a href="speakers.html">Speakers</a></li><li><a href="sponsors.html">Sponsors</a></li><li><a href="about.html">About</a></li></ul></nav></div></header>
+<main id="main" tabindex="-1"><div class="wrap">
+<h1>Sessions</h1>
+<section class="entry"><h2 id="2aYp8wL6GKE6eNMTy">Refactoring of Legacy Code</h2>
+<p>Speaker: <a href="speakers.html#X3R2KQjyN4iZJLRag">Avi Etzioni</a></p>
+40min talk
+programming-methodology
+refactoring
+<p>In this talk I'll take a piece of code that holds common code-smells that usually can be seen in legacy code and I'll show how to systematically refactor it using TDD.<br>This talk should help removing the fears that usually accompany developers when need to touch legacy code by presenting a hands on gradual improvement, backed up by tests.</p>
+<p>The example case will be using Java but the concepts are not specific to Java and could be applied with any programming language.</p>
+</section>
+<section class="entry"><h2 id="2boj9jdsKveECK9GM">Microservices and Event-Driven-Architecture with Clojure and Kafka</h2>
+<p>Speaker: <a href="speakers.html#JhKXMcPTQfkPwHGfy">Nir Rubinstein</a></p>
+40min talk
+programming-methodology
+micro-services
+architecture
+devops
+programming-framework
+<p>A talk presenting how we modelled and designed our services in AppsFlyer:</p>
+<ol>
+<li>How Micorservices work for us, how we deal with deployment, service discovery, SOC, storage etc. </li>
+<li>How the data that is sent to AppsFlyer is modelled as a stream of events which is delivered over Kafka and how using Kafka allows us to easily deploy new services, keeps us resilient and even helps us test our code. </li>
+<li>How using Clojure changed how we reason about code and data and actually changed the way we develop and deploy services</li>
+</ol>
+</section>
+<section class="entry"><h2 id="3Z6nqNGdR6EckhWKb">Power Trip with a Power Drill - Monitoring distributed systems with Riemann</h2>
+<p>Speaker: <a href="speakers.html#RvsocFjvB9MbwFbkE">Itai Frenkel</a></p>
+40min talk
+monitoring
+devops/tools
+<p>Forter has been using Riemann for almost a year in production to monitor our highly complex distributed system. We are using Riemann as our hub for alerts(Pager Duty), latency and exception reporting(Kibana) , continuous integration and system probes (GitHub). This presentation will cover Riemann patterns for maintenance-mode, state machine based alerts, statistical alerts, system and integration tests based alerts, event enrichment and aggregation for reporting, integration with GitHub status API. Learn how Riemann's unique architecture can scale linearly to handle high event throughput. Ohh yeah, there's going to be Clojure, lots of it.</p>
+</section>
+<section class="entry"><h2 id="3sGqwMciCRvoyYKTJ">Putting the 'D' in TDD</h2>
+<p>Speaker: <a href="speakers.html#r4PcoZH3CE3avctSc">Shai Yallin</a></p>
+40min talk
+testing
+programming-methodology
+life-hacking
+<p>What is software design? How does it relate to writing code? many of us are using agile methodologies nowadays, but how can we reconcile these with the concept of software design as we currently know it?</p>
+<p>In this talk, I will share with the audience my personal journey with Test-Driven Development (and Design) over the last 4 years, a journey that started with me assuming that I know what TDD is and how one should write tests and over time has repeatedly proved me wrong, making me more humble and open to new ideas - and by way of that, helped me become a better engineer. </p>
+<p>This is not a talk about code. It's about adopting a Zen-like approach to software design, using TDD as our guide.</p>
+</section>
+<section class="entry"><h2 id="4eTos8T9QfgZhrLYP">Build a big data dashboard with Ember.js</h2>
+<p>Speaker: <a href="speakers.html#QNRv6DJTMMjokBzL7">Shai Alon</a></p>
+Open Source in Israel
+workshop
+web
+front-end
+<p>Considering migrating your app from Backbone / Angular / Other legacy?</p>
+<p>Building interactive dashboards requires state of the art front end application architecture.<br>This talk unveils a new open source project <a rel="nofollow" href="https://github.com/shaialon/ember-admin-dashboards">https://github.com/shaialon/ember-admin-dashboards</a> that will allow you to build your next dashboard rapidly and serve as a starting point for your new application.</p>
+<p>The project core uses Ember.js - the leading front end framework for building large scale single page applications (<a rel="nofollow" href="http://builtwithember.io/">http://builtwithember.io/</a>), together with AdminLTE - the leading admin template on Github. Deployment and asset management are also handled end to end with Heroku and Ember CLI.</p>
+<p>The example dashboard uses Twitter's streaming data and includes maps, charts, and drill-down features - using Ember's components ("roughly equivalent to an E restricted, transcluded, isolate-scoped directive in Angular").</p>
+<p>Don't forget to star and fork one for your own!<br><a rel="nofollow" href="https://ember-admin-dashboards.herokuapp.com/">https://ember-admin-dashboards.herokuapp.com/</a></p>
+</section>
+<section class="entry"><h2 id="5DnTzfkYx5ZYdCoLf">Experimenting on Humans - Advanced A/B Testing</h2>
+<p>Speakers: <a href="speakers.html#BDDJgqvaALSoyyrpR">Talya Gendler</a>, <a href="speakers.html#bkDfDzpcNdkcwu3WT">Aviran Mordo</a></p>
+Open Source in Israel
+programming-methodology
+product
+a/b-testing
+case-study
+<p>How do you know what 60 millions users like?<br>Wix.com is conducting hundreds of experiments per month on production to understand which features our users like and which hurt or improve our business.<br>In this talk we’ll explain how our engineering team is supporting our product managers in making the right decisions and getting our product road map on the right path. We will also present some of the open source tools we developed that help us experimenting our products on humans.</p>
+</section>
+<section class="entry"><h2 id="67BiMY9jb2z4YexZP">Continious Deployment with Docker</h2>
+<p>Speaker: <a href="speakers.html#EBmbqCpLb83ar9tpC">Ariel M. Moskovich</a></p>
+40min talk
+devops/tools
+<ul>
+<li>Deployment workflow: From SCM to production in an heartbeat without loosing any heartbeats.</li>
+<li>Managing image versions: Deploying &amp; Reverting Fast.</li>
+<li>Using Docker API</li>
+<li>How Docker can crash your production and how to avoid that.</li>
+<li>Configuration management and docker </li>
+<li>Where to use Marathon/Mesos and where not.</li>
+<li>Useful scripts for collecting metrics and view logs without accessing the containers.</li>
+</ul>
+</section>
+<section class="entry"><h2 id="9PQJ5LRMtnyeSi3cc">Consul - much more than a Service Discovery Tool</h2>
+<p>Speaker: <a href="speakers.html#svEzsjy6Hamfc695B">Alon Becker</a></p>
+40min talk
+devops/tools
+service-discovery
+<p>In a conversation with Chef and Puppet practitioners in the company I heard the same complaint over and over again. Configuration Management is sooo much better than manually configuring servers, but it is painful because all the configuration points that you still need to manage. Enter Service Discovery, a way to connect our different services together with no configuration. Service Discovery is great, but Consul is service discovery and much much more. It solves some of our orchestration issues and does configuration management as well. It is a key value store and a DNS server and its killer feature is Consul Events and Consul Templates.</p>
+<p>I want to explain our Consul use cases, what it can do and where we are going with it. It is not one tool to rule them all, but it is a critical piece of our new infrastructure.</p>
+</section>
+<section class="entry"><h2 id="9hftG3biQTENTeP9K">Artificial Intelligence - Is anyone building the terminator yet?</h2>
+<p>Speaker: <a href="speakers.html#fkXtRRkMauXFSdL9b">Hagai Levin</a></p>
+Ignite
+AI
+<p>Popular culture and sci-fi have introduced us to some pretty cool artificially intelligent characters. But how far are they from reality?<br>In the last years many advances have been made in the field of artificial intelligence. What has been done so far? What does the future hold? And how scared should we be of meeting a real-life Terminator on the street?</p>
+<p>I'd like to give you a glimpse at the answers to these questions. You might be surprised by what you hear and see...</p>
+</section>
+<section class="entry"><h2 id="AS8o7CgACMLh3qGdt">Technical leadership - more impact in less time!</h2>
+<p>Speaker: <a href="speakers.html#4XpnBA3mknYyC9eFs">Gili Nachum</a></p>
+Ignite
+leadership
+culture
+<p>Are you a technical leader in your org, or aspire to be one?<br>You're packed with great ideas but have no time or people to implement them?<br>Everyone faces the same condition, yet good leaders manage to do it, I'll share my methodology in 5min or less.</p>
+</section>
+<section class="entry"><h2 id="AzYMQM4cKTXitHA7Y">Developing a public API</h2>
+<p>Speaker: <a href="speakers.html#JBXdp43eXCxFDBc4n">Yonatan Maman</a></p>
+40min talk
+programming-methodology
+case-study
+<p>Having a public API is a common approach when companies want to make the shift from being a solution and become a platform.<br>In the last year, while developing Outbrain's Amplify public API, we had dilemmas, we faced challenges and learned valuable lessons.</p>
+<p>In this session I will share what we have learned in term of development, execution and management of a public API, and will talk about things like:</p>
+<ul>
+<li>How to build the development team, and how to set its objectives.</li>
+<li>Why it is important that the business guys your work with will know what is API ?</li>
+<li>Why developing public API is different in term of the involvement of the developers in the business decisions, settings the priorities and meeting the users ?</li>
+<li>Which versioning approach to take ?</li>
+<li>What you should know, and do before launching public API ? </li>
+<li>Documentation </li>
+<li>Testing - Automatic, manual</li>
+<li>Monitoring</li>
+<li><em>"This is not a pure RESTFul"</em> is it a valid argument ?</li>
+<li>How to maintain the internal API together with the public API ? </li>
+<li>How to within the organization the importance of the API ?</li>
+<li>The importance of <em>"eating your own dog food"</em></li>
+</ul>
+</section>
+<section class="entry"><h2 id="BWmBDAh5cEMAR8tFS">What's wrong with TDD?</h2>
+<p>Speaker: <a href="speakers.html#AiTtdbwyhprrCMytS">Dror Helper</a></p>
+Ignite
+programming-methodology
+testing
+<p>Test driven development is a well-known agile methodology that is practiced throughout the software industry. A developer that uses this “test first” approach is more productive, writes less bugs and his coffee tastes better (although I'm not 100% sure about the last statement).<br>If TDD is so great how can there be software projects that are not developed using it?<br>Unfortunately there is no lack of stories of bright individuals who tried and failed using TDD; Some even claim that TDD is a complete waste of time.<br>So who is right – the TDD practitioners or the ones that claim it to be a complete hoax? In this session I’ll discuss Test Driven Development (or is it Test Driven Design) its pro &amp; cons and the when and how to use it in order to succeed in your project.</p>
+</section>
+<section class="entry"><h2 id="CxYFivAMjYfGsZ7gP">5 Bullets to Scala Adoption</h2>
+<p>Speaker: <a href="speakers.html#XcbHphEJ9pmb3LbXi">Tomer Gabel</a></p>
+40min talk
+programming-language
+Scala
+<p>So you've heard of this newfangled "Scala" thing and think it might be worth checking out. Good for you! Unfortunately, it's also daunting. Your first search for Scala is likely to pitch it as a "statically-typed hybrid object-oriented and functional language", which is technically true but doesn't really help much. Instead, this talk will provide an overview of the language, focusing on five highly practical advantages Scala has over Java without a brain hemorrhage-inducing paradigm shift, followed by some tips and recommendations on Scala adoption in the real world and (as time allows) open-ended Q&amp;A.</p>
+</section>
+<section class="entry"><h2 id="Dekx6XaujGpHCFmWu">JTLocalize - an iOS localization framework</h2>
+<p>Speaker: <a href="speakers.html#2xEbiNoudjw4X6dLi">Matan Eilat</a></p>
+Open Source in Israel
+mobile
+localization
+<p>JTLocalize is an open source internationalization &amp; localization framework for iOS, developed by JoyTunes.</p>
+<p>When we wanted to localize our app Piano Maestro, we discovered that there are several issues that are very hard to deal with using the tools Apple gave us for localizing iOS apps. For instance: effectively internationalizing Interface Builder documents, and handling localization of diffs between different versions of the app.</p>
+<p>We eventually developed our own infrastructure, that includes:</p>
+<ul>
+<li>An Objective-C Pod with some localization utilities &amp; localizable UI components for your iOS app.</li>
+<li>A python package &amp; a command line tool that will handle the process of preparing string files for translation, handling diffs between different versions of the app, and more.</li>
+</ul>
+</section>
+<section class="entry"><h2 id="E8Mfns6GXTj6jf4J6">Loop into the Javascript Event Loop</h2>
+<p>Speaker: <a href="speakers.html#zPRvfMcCjboCLBquv">Yonatan M</a></p>
+Ignite
+programming-language
+web
+<p>This short talk will explain how javascript handles being both single-threaded and non-blocking. We'll demystify the "Event Loop" and how concurrency works in javascript. If a coworker ever helped you solve a bug by wrapping a function with a <code>setTimeout(myFunc, 0)</code> and you felt cheated, this talk is definitely for you.</p>
+</section>
+<section class="entry"><h2 id="FB9ADuP6pDqcGf7tq">Superpowers of software development</h2>
+<p>Speaker: <a href="speakers.html#YLprpX38TajD5C533">Yoav Rubin</a></p>
+Ignite
+life-hacking
+<p>Not all skills are created equal, while some are baseline (such as the ability to develop) there are other skills that act as force multipliers. Developers who master these skills can produce better software in a fraction of the time standard developers can.<br>In this talk I'll go over some of these skills and present how mastering them can make you a developer with superpowers.</p>
+</section>
+<section class="entry"><h2 id="G55eQaRNcbRPvJhSu">Magneto - taking our Automated Testing to the next level</h2>
+<p>Speaker: <a href="speakers.html#DhZneQiSkgqEYuhje">Ran Ben Aharon</a></p>
+40min talk
+testing
+mobile
+<p>Committing to Continuous Delivery at <a rel="nofollow" href="http://everything.me">EverythingMe</a> meant that we had step our game up when it comes to version quality visibility.</p>
+<p>Our existing solution simply didn't cut it, so we created <strong>MAGNETO - "<em>Command your Droids</em></strong> - an open source Android Test Automation framework focusing on speed, ease and visibility.</p>
+<p>In this talk I'll elaborate on how this awesome tool came to be, what's so special about it and of course lots of demos.</p>
+</section>
+<section class="entry"><h2 id="GK8QNv6vhAb763iwZ">"Interactive Deep Analytics.html" Dashboard</h2>
+<p>Speaker: <a href="speakers.html#DEgDqpXpJoF3ZEma2">yaniv shalev</a></p>
+Open Source in Israel
+data
+<p>There are many BI systems. What's different and challenging about dashboard in particular is the combination of simplicity and actionability which makes building and optimization of an interactive dashboard a damn hard problem.<br>Come and learn more about real life techniques of how to build a big data interactive dashboard.</p>
+</section>
+<section class="entry"><h2 id="GehMDtzJSNFLna7A6">A newcomer's view of the Israeli Video Games industry</h2>
+<p>Speaker: <a href="speakers.html#kFuxy5pzFT6nkvnCE">Oded Magger</a></p>
+Ignite
+gaming
+<p>Yes, there IS such a thing as the Israeli games industry!<br>As a kid, I dreamt of developing computer games. This dream came true almost by incidence when I stumbled upon my current job, and realized there's a bustling community of Israeli game developers.<br>I will share with my impressions of this flourishing local industry as a newcomer, and offer a few tips for anyone who wishes to make games for a living.</p>
+</section>
+<section class="entry"><h2 id="H7CJj6QoCmAL42uy8">Putting your local Israeli Open Source community on the international map</h2>
+<p>Speaker: <a href="speakers.html#qDPHJAWFDjsvfmynv">Miriam Schwab</a></p>
+Open Source in Israel
+community
+<p>The local Israeli Open Source communities are very strong, and can be stronger and contribute more if we connect and cooperate with communities elsewhere. I have been working on integrating our local WordPress community with the extended communities for a number of years now, and in this talk I'll give some tips on making this happen for other groups.</p>
+</section>
+<section class="entry"><h2 id="HJKT4GYSqrkxzwpe5">Same Problems, Different Actors: Symmetry in the Content Discovery Marketplace</h2>
+<p>Speaker: <a href="speakers.html#2epJuQeFNh8xq866E">Ronny Lempel</a></p>
+40min talk
+keynote
+<p>Content discovery services (CDS) serve content recommendations to users on publisher sites. Some of those recommendations showcase the publisher's own content, while other recommendations are sponsored by content promoters, who pay the service - and by proxy, the publisher - when users choose to consume their content.</p>
+<p>This business model puts the CDS at the center of the triangle consisting of end users, publishers and buyers. Those parties' interests are not aligned, and are sometimes at odds with each other. Despite these differences, many of the underlying optimization problems have similar structure. </p>
+<p>This talk will examine the content discovery marketplace from the viewpoints of the different actors, and will show how different business problems boil down to similar computational challenges.</p>
+</section>
+<section class="entry"><h2 id="JYkKfaXGPjfSSh4Cv">Batyam - a simple, stronger, collaborative dashboard</h2>
+<p>Speaker: <a href="speakers.html#oD79zZWEE7PFH8GXw">Sella Rafaeli</a></p>
+Open Source in Israel
+data
+tools
+<p>Alongside company (and data) growth at Fiverr we were having a hard time making sure everyone had access to data and insights from all of our databases (internal multiple and separate instances of MySQL, Postgres, Mongo, Redis, CouchBase, Impala, etc) and external data sources (e.g. Google Analytics, New Relic, etc). </p>
+<p>So we built an internal tool to enable creation, sharing, running and visualisation of queries over any data source. Now every 'user' (company employee) can run their queries ('How many new users have joined in past 24 hours?', 'What percentage of buyers are from US?', 'Which security question is most popular?'), and any employee can browse others' queries (as well as view their results, in the browser). You only need to know the <em>business question</em> you are interested in, in order to view its data. </p>
+<p>App is SPA (in browser) and query-browsing UX is similar to SublimeText browsing - you can browse by folder or by fuzzy-search autocompletion of name/desc of query, which enables very easy orientation. Queries are mostly business-oriented, with the end goal of making sure our employees are as knowledgable as possible about "what's going on" in the company analytics - a growing problem as we scale in terms of business complexity. </p>
+<p>The project was naturally made by Israelis (us) and for Israelis (well, us). :) </p>
+</section>
+<section class="entry"><h2 id="KFKKPdyRXkiAqim3b">The Career Ladder is not in the Office</h2>
+<p>Speaker: <a href="speakers.html#WcKv474aiMPkgPC3x">Nir Dremer</a></p>
+40min talk
+life-hacking
+<ul>
+<li>The main factors to evaluate different companies for</li>
+<li>Self Observation</li>
+<li>How to define goals</li>
+<li>7 Short Career Stories</li>
+<li>Q&amp;A</li>
+</ul>
+</section>
+<section class="entry"><h2 id="N5Cx7ZT4jh8kdkjf8">CloudSlang – open source workflow engine to automate your docker process</h2>
+<p>Speaker: <a href="speakers.html#b5GzdSv88e8JAhWJ9">Meir Wahnon</a></p>
+Open Source in Israel
+devops/tools
+<p>Present new Open Source project CloudSlang (previously Score) <a rel="nofollow" href="http://www.cloudslang.io/">http://www.cloudslang.io/</a><br>Show how it eases the creation of process based orchestrations and automations.</p>
+<p>Although score orchestration technology can be used in various use-cases, it is designed with DevOps and Day-2 Operations use-cases in mind.<br>score is coming with "out-of-the-box" Docker and OpenStack capabilities, an easy-to-use CLI and a YAML-based DSL that enables quick creation and triggering of flows” </p>
+</section>
+<section class="entry"><h2 id="NrHZHCukNczgwpqQf">HTTP/2 in 5 Minutes</h2>
+<p>Speaker: <a href="speakers.html#Rk6oAZ4teFFHbyu5M">Ben Maraney</a></p>
+Ignite
+web
+<p>HTTP/2 just got approved and browser support is coming fast.</p>
+<p>Learn why HTTP/1.1 made the web slow and hacky, how HTTP/2 fixes it and what it means for web developers.</p>
+<p><strong>This session will be presented in English</strong></p>
+</section>
+<section class="entry"><h2 id="Ntkq6XYBcbiDCtfgb">Distribution First</h2>
+<p>Speaker: <a href="speakers.html#sunFBnipvqSYPdfQc">Lital Hassine</a></p>
+Ignite
+case-study
+growth
+product
+<p>You have a solid product, you have a team with a proven record to deliver products in high quality and on time - it did that in the alpha and beta phases. Now the big challenge is distribution - How to get millions of users? </p>
+<p>This is where we stand today at JoyTunes and we would like to share our "exploration era" guidelines that we established to crack distribution and some of our findings along the way.</p>
+<ul>
+<li>What experiments we run on our customers?</li>
+<li>How we build minimal products/features to disqualify our assumptions?</li>
+<li>What surprising things we learned about our users?</li>
+</ul>
+</section>
+<section class="entry"><h2 id="jrueTTCGDcuk6vCtp">Open Source Community Grooming</h2>
+<p>Speaker: <a href="speakers.html#Js62NwdDf7hqjBH4E">Lior Kesos</a></p>
+40min talk
+community
+open source
+<p>The tools, practices and challenges of managing a mature open-source project &amp; community</p>
+</section>
+<section class="entry"><h2 id="QAccw5PDNSqFXPX4M">Captain's Log - Applying Kaizen &amp; Scrum to become a ninja developer</h2>
+<p>Speaker: <a href="speakers.html#kGrdFbtYnKxWLDiLS">Asaf Mesika</a></p>
+Ignite
+life-hacking
+<p>In this 5 minutes lightning talk I will try to explain how I managed to transform my self from a good to a ninja developer using a system I developed called "The Captain's Log". </p>
+<p>Each and every one of us has amazing skills and qualities together with some serious pitfalls. Those downsides can make the difference between a mediocare and an outstanding developer. Recognizing what they are is the first step, while the crucial step is overcoming them. Doing that requires a system that you can sustain for years aimed at personal improvment ultimatey affecting your carrer.</p>
+<p>The Captain's Log is system that staples a Daily log of your activities much like you see in Star Trek (Captain Picard) but in a Google Doc, and the routines of Scrum: Planning &amp; retrospective on a weekly, quartely and yearly basis. </p>
+<p>It's simple yet ultra effective. I've been using this system for 3 years and it did wonders to my professionlism, which why I want to spread the word.</p>
+</section>
+<section class="entry"><h2 id="QsHFDP63oZZ7KoLLT">The ugly truth: 11 ways to learn what users really think about your product</h2>
+<p>Speaker: <a href="speakers.html#uNKDYrsY3MoTXShFF">Iris Shoor</a></p>
+40min talk
+product
+<p>Whether you own a small GitHub project or a part of a well-known application, understanding what people REALLY think about your product is critical. "Talk with your users!” and "Track what they do!" are two of the most common pieces of advice you’ll hear. The problem is that the users you can track or talk to are far and away those that use and like the product. To get a complete view of your product, you need to be able to answer questions like: Why did users leave your product? What do users miss? And how can you bring users back? In this talk, we'll be discussing the following topics:</p>
+<ul>
+<li>How to get ALL users to answer your emails</li>
+<li>How to identify the critical moments when users are about to leave and bring them back</li>
+<li>Which wording to use to get honest feedback</li>
+<li>The important stats you're not using today</li>
+<li>The one question that helped us understand our users' needs </li>
+</ul>
+</section>
+<section class="entry"><h2 id="TaodH7Xv65ZGjPtWW">gobench :: ApacheBench (ab) on steroids</h2>
+<p>Speaker: <a href="speakers.html#2mCnFeoSq4TKJJwNf">Uri Shamay</a></p>
+Open Source in Israel
+tools
+testing
+performance
+<p>There are many tools to massively stress-test your HTTP/HTTPS service without using hundreds of Amazon EC2 machines (JMeter is not one of them):</p>
+<p>ab, siege, weighttp, httperf, wrk</p>
+<p>All those tools are written with scalability in mind to support "unlimited" connections with just a few OS native threads. To support that scalabilty, those tools are written in an event model with callback hell in C/C++. Unfortunately, if you need to customize the tools with some specific modification for your service, or just hook the flow for more trace-ability, you are totally screwed because of C/C++ spaghetti code. Also, you need to spent a few hours at stackoverflow.com to successfully compile those changes using complex build tools.</p>
+<p>In this session I will talk about an open source tool that I wrote: gobench (<a rel="nofollow" href="https://github.com/cmpxchg16/gobench">https://github.com/cmpxchg16/gobench</a>). This tool gives you the same performance as those hardcore tools thanks to Go (golang), and the ability to modify the code and compile it while still staying sane. This is available thanks to Go and the concurrency simplification it offers, and to a single command to compile a single big statically binary with no dependencies, that will work on any Linux distro! YEAH!</p>
+</section>
+<section class="entry"><h2 id="XFjdSijm82Y4Afngm">Y’all don't know how to interview developers!</h2>
+<p>Speaker: <a href="speakers.html#EpgBmBAwBxc25aAtD">Ori Hoch</a></p>
+Ignite
+recruitment
+<p>From my experience (on both sides of the hiring process) a lot of people really don't know how to hire developers and I was happy to find out that it's not only my personal experience. It seems there is a shift in the industry which is backed by some articles and blog posts from leading people.</p>
+<p>In this talk I will share some of my personal experience and anecdotes but will also back it up with some serious arguments.</p>
+</section>
+<section class="entry"><h2 id="YapN2NL5xCdJoNFkq">Accord: A sane validation library for Scala</h2>
+<p>Speaker: <a href="speakers.html#XcbHphEJ9pmb3LbXi">Tomer Gabel</a></p>
+Open Source in Israel
+programming-framework
+<p>Accord is a validation library written in and for Scala. Compared to <a rel="nofollow" href="http://jcp.org/en/jsr/detail?id=303">JSR 303</a> and <a rel="nofollow" href="https://github.com/scalaz/scalaz/blob/scalaz-seven/core/src/main/scala/scalaz/Validation.scala">Scalaz validation</a> it aims to provide the following:</p>
+<ul>
+<li><strong>Composable</strong>: Because JSR 303 is annotation based, validation rules cannot be composed (annotations cannot receive other annotations as parameters). This is a real problem with some Scala features, for example <code>Option</code>s or collections. Accord's validation rules are trivially composable.</li>
+<li><strong>Simple</strong>: Accord provides a dead-simple story for validation rule definition by leveraging macros, as well as the validation call site (see example below).</li>
+<li><strong>Self-contained</strong>: Accord is macro-based but completely self-contained, and consequently only relies on the Scala runtime and reflection libraries.</li>
+<li><strong>Integrated</strong>: Other than providing its own DSL and matcher library, Accord is designed to easily integrate with other libraries, and provides out-of-the-box integration with <a rel="nofollow" href="https://github.com/wix/accord/wiki/Spring-Integration">Spring Validation</a>, <a rel="nofollow" href="https://github.com/wix/accord/wiki/Specs%C2%B2-Integration">Specs2</a> and <a rel="nofollow" href="https://github.com/wix/accord/wiki/ScalaTest-Integration">ScalaTest</a>.</li>
+</ul>
+<p>Accord is developed and used at <a rel="nofollow" href="http://www.wix.com">Wix</a> and distributed under the <a rel="nofollow" href="http://www.apache.org/licenses/LICENSE-2.0">Apache License, Version 2.0</a>, which basically means you can use and modify it freely. Feedback, bug reports and improvements are welcome!</p>
+</section>
+<section class="entry"><h2 id="ZcN9QbmsfAfLknk5a">Storm in under a second</h2>
+<p>Speaker: <a href="speakers.html#NobmwfzTegeeDM65B">Re'em Bensimhon</a></p>
+40min talk
+data
+scalability
+case-study
+<p>Storm is an obvious choice for high-throughput processing but it's a little out of its territory when you also need to maintain low latency. It doesn't have to be that way, though. We at Forter devised a few components and practices to help us build scalable high-throughput and low-latency storm topologies for our real-time fraud detection system. We'd like to share some of the lessons we learned and our ways of handling the issues. From low-latency join bolts to "escape-routes" for sub-topologies, in this talk we'll reveal all the nitty gritty of how we keep our pipeline processing under one second while maintaining data integrity, robust monitoring and code simplicity.</p>
+</section>
+<section class="entry"><h2 id="ev4ERxP7qPc7S9ai9">Eating the cake (open source) while leaving it whole (keeping your core business closed source)</h2>
+<p>Speaker: <a href="speakers.html#EpgBmBAwBxc25aAtD">Ori Hoch</a></p>
+Open Source in Israel
+open-source
+case-study
+<p>Most companies can't (or won't) open source their code, maybe for good reasons. In this talk I will show how you can open source some of your code, but leave your core business closed source. I will show how I did it in Kaltura with a closed source application and will demonstrate the advantages for this method - which include both technical and cultural advantages.</p>
+</section>
+<section class="entry"><h2 id="fQ8Eg8MnimDJufg4f">Developers like winning: use gamification to promote code reviews</h2>
+<p>Speaker: <a href="speakers.html#cbsKkZsZu3rmpkP92">Tzach Zohar</a></p>
+Ignite
+programming-methodology
+code-review
+<p>How to promote helpful code reviews by gamifying the code review process, using the open-sourced github-comment-counter: <a rel="nofollow" href="https://github.com/tzachz/github-comment-counter">https://github.com/tzachz/github-comment-counter</a>. Research shows that you can drive people to act by awarding them with points, no matter how meaningless these points are. At Kenshoo, we rank our reviewers and present the leaderboard for all to see, which incurred a ~130% bump in number of code review comments.</p>
+</section>
+<section class="entry"><h2 id="fy5n9vFiX7hjNQk63">JVM Garbage Collection logs, you do not want to ignore them!</h2>
+<p>Speaker: <a href="speakers.html#Fh2Rnf2uyPggcMzww">Haim Yadid</a></p>
+Ignite
+JVM
+GC
+debugging
+<p>Developing your application in Java or in one of the other JVM languages such as Scala, Clojure, Groovy or JRuby?<br>Basing your infrastructure on a JVM based third party service such as Spark,Cassandra,Storm, Kafka, Elastic Search, Finagle etc?<br>If the answer to one of the questions is yes you should configure and monitor the JVM Garbage collection logs. Failing to do so may expose you to scalability and latency issues that won't even make sense unless you are aware of the behavior (or misbehavior) of your garbage collector.<br>In this ignite talk we will briefly learn how to configure the logs and how to interpret them. </p>
+</section>
+<section class="entry"><h2 id="hE5xETnXoCkeSDcR8">Scaling with microservices architecture and multi-cloud platforms</h2>
+<p>Speaker: <a href="speakers.html#bkDfDzpcNdkcwu3WT">Aviran Mordo</a></p>
+40min talk
+micro-services
+scaling
+architecture
+<p>In 6 years, Wix grew from a small startup with traditional system architecture (based on a monolithic server running on Tomcat, Hibernate, and MySQL) to a company that serves 60 million users. To keep up with this tremendous growth, Wix’s architecture had to evolve from a monolithic system to microservices, using some interesting patterns like CQRS to achieve our goal of building a blazing fast highly scalable and highly available system.</p>
+</section>
+<section class="entry"><h2 id="mEeYGRseKsaEc3XfC">Isomorphic Javascript - The Next Big Thing in Web Development</h2>
+<p>Speaker: <a href="speakers.html#sAXoPB93TAeLxrY8J">Elad Levy</a></p>
+40min talk
+web
+<p>We all love developing single page web apps, it's fast, snappy, cool, and makes us (developers) happy. Most of the logic lives in the client, and it doesn't need to refresh the page to fetch new data. That's all great but it's comes with lots of flaws like poor SEO, long first page load time and code logic duplication between client and server.<br>What if we could just take the pros from both single page app and a traditional server web app and build a true solution for web apps? Isomorphic javascript is the answer!<br>Imagine you can share your view logic between client and server, they both will be able handle routing and rendering pages. This is now possible using Node.js platform.<br>In this talk we'll explore the new world of isomorphic javascript, what does it mean and how you can jump on the bandwagon.</p>
+</section>
+<section class="entry"><h2 id="nW8CJ9NkLHvhBARSB">Reactive by Example</h2>
+<p>Speaker: <a href="speakers.html#ssfwPLYSKMZX7Fj36">Eran Harel</a></p>
+40min talk
+case-study
+scalability
+reactive
+resilience
+<p>A cool story about the evolution of our monitoring infrastructure. From the naive approach to a super resilient system.</p>
+<p>How do we manage to handle 4M metrics / minute, and over 1K concurrent connections?<br>What strategies did we try to apply and where did it fail?<br>What are the techniques and technologies we use in order to achieve this?<br>How do we handle errors, and failures at this scale?<br>What can we still improve?</p>
+</section>
+<section class="entry"><h2 id="oRQqYRHnWpe5qWhoD">Two engineers walk into a Stand-up Comedy Club</h2>
+<p>Speaker: <a href="speakers.html#tzTYm3DCYEfYPxss7">Nir Katz</a></p>
+40min talk
+stand-up
+<p>This is not going to be an ordinary reversim talk.<br>I equally love computer engineering and stand-up comedy. So in this lecture I'm first going give a brief overview of stand-up comedy (in America): history, types and what are the traits of the great stand-up comedians. Following this overview I'm going to show 3 stand-up comedians who used to be engineers and how to managed to connect to the "regular" audience. The presentation will include about 20 minutes of videos (in English), the talk is in Hebrew.</p>
+</section>
+<section class="entry"><h2 id="q8BGFF8wM5DokpZMc">Should you move from Objective-C to Swift?</h2>
+<p>Speaker: <a href="speakers.html#6NHk2kMMdjwdW5Cet">Yoni Tsafir</a></p>
+40min talk
+mobile
+programming-language
+<p>Swift is a shiny new language for iOS development, introduced during WWDC 2014 (June).</p>
+<p>We'll try to answer the following questions about Swift:</p>
+<ul>
+<li>Is Swift production ready?</li>
+<li>What is the current state of Swift and its development tools?</li>
+<li>Should you learn Swift or Objective-C if you have no background in iOS development?</li>
+<li>Should you write your next iOS app in swift if you already know Objective-C?</li>
+<li>I have an existing app with an existing Objective-C codebase. Should I: <ul>
+<li>Port it entirely to Swift?</li>
+<li>Write new classes in Swift and keep maintaining Objective-C code as is?</li>
+<li>Keep developing it in Objective-C?</li>
+</ul>
+</li>
+<li>What are some general pros &amp; cons of Objective-C vs. Swift?</li>
+<li>And more...</li>
+</ul>
+</section>
+<section class="entry"><h2 id="qLezrTGCWnQ4seArA">Programming with Millions of Examples</h2>
+<p>Speaker: <a href="speakers.html#4kc9Qwvsmbch3N3ME">Eran Yahav</a></p>
+40min talk
+keynote
+<p>The vast amount of code available on the web is increasing on a daily basis. Open-source hosting sites such as GitHub contain billions of lines of code. Community question-answering sites provide millions of code snippets with corresponding text and metadata. The amount of code available in executable binaries is even greater. In this talk, I will cover recent research trends on leveraging such "big code" for program analysis, program synthesis and reverse engineering. Along the way, we will consider a range of semantic representations based on symbolic automata, tracelets and numerical abstractions as well as different notions of code similarity based on these representations. Finally, I will show applications of these techniques including semantic code search in both source code and stripped binaries, code completion and reverse engineering.</p>
+</section>
+<section class="entry"><h2 id="qbT7S6CaDdKADJgLL">Scaling up your R&amp;D group</h2>
+<p>Speaker: <a href="speakers.html#C98D3E6eWDoeqPPsL">Avi Wortzel</a></p>
+40min talk
+case-study
+scaling
+culture
+<p>Dealing with multiple teams in a product development organization is always a challenge.</p>
+<p>I would like to share with you a live case study about how we switched from a traditional R&amp;D structure into a small product oriented start-up’s teams.<br>These are some of the challenges we had to deal with:<br>How to brake a single product development team into small pieces while keeping autonomy and productivity?<br>How to use technical guilds to maintain a high technical level, personal development and collaboration between the “distributed” development team?<br>How to create a culture, based on developer accountability even without a direct manager around?<br>How to maintain high developers utilization in a small heterogenous feature team (iOS, Android, Web, Infrastructure)?<br>How we use release trains model for lean development in cross mobile platforms world and, what is our strategy for continuous delivery implementation. </p>
+<p>I invite you to hear our personal experience about growing from a small start-up, to a middle size development organization. I invite you to hear how we maintained our developer happiness, start-up culture, productivity and giving each team members the ability to affect the product development (in both product and technical aspects).</p>
+</section>
+<section class="entry"><h2 id="sk42ziAvy47MGBrLF">Confessions of a Java developer that fell in love with the Groovy language</h2>
+<p>Speaker: <a href="speakers.html#egLMkZQuoLdWN2GLX">Victor Trakhtenberg</a></p>
+40min talk
+programming-language
+programming-framework
+<p>After many years of Java development on various projects as a developer or architect and leading other Java developers, I felt that we can do <strong>better</strong>; we, Java developers, can be more <strong>productive</strong>. We can achieve more with less ceremonies. We can <strong>get things done</strong> with less code.</p>
+<p>And then I met <strong>Groovy</strong>. It was not a love at first sight: "Hey, no type declarations? No return statement? No.... ". But then I realized: Under the hood, it is still the same old <strong>JVM</strong>, the syntax is just different. I can progress at my own pace: Java code is already Groovy code, I can learn feature by feature and then use it at my convenience.</p>
+<p>That is what I did. For the first few months my Groovy code was almost a Java code, but as I conquered another feature and another feature I got it: Groovy is not only improved Java, there are many <strong>new concepts</strong> that I was not aware of them before: dynamic language, closures , functional programming, meta programming and much more.</p>
+<p>Thanks to Groovy I became a <strong>better developer</strong>. Thanks to Groovy I learnt new concepts and now I am not afraid of any new programming language (I already did my first steps with Scala).<br>Come and hear my <strong>ode to Groovy</strong>.</p>
+<p>In this talk I will share my view on why every Java developer <strong>must</strong> know Groovy. Groovy may not replace Java in your organization, but it will definitely enrich your professional capabilities and make you a better and more productive developer. </p>
+<p>And yes, I will talk about recent 'Groovy/Grails funding announcement' that created a lot of buzz recently, you definitely want to hear what I have to say about it! </p>
+</section>
+<section class="entry"><h2 id="vHwHikJGkNDG9bjmZ">How to Create a Native-Like experience in the Mobile Web</h2>
+<p>Speaker: <a href="speakers.html#dMJbzTC2JQrTR7kef">Amit Zur</a></p>
+40min talk
+mobile
+web
+<p>Developing for mobile web is nothing like developing for desktop. The browser is slower, the mouse and keyboard interface switched to touch, and the usage profile is different - launch quickly, ditch even quicker. In order to get to a native-like experience, developers need to have a deeper understanding of the browser, know the limitations, and get acquainted with new ways to do things that were traditionally coded in a much more tolerant environment. Animations, caching, forms, data, design, scrolling, event handling, etc. - all these have to be treated differently. I will share my findings from several years exploration of trying to get to that native-like promised land on the small form factor. The presentation will encompass several HTML5 and CSS3 features overview, live HTML examples of animation profiling, and a bit of tooling tips.</p>
+</section>
+<section class="entry"><h2 id="yFpX9vJpPxWD9EsoG">How to build a succesful opensource community</h2>
+<p>Speaker: <a href="speakers.html#iPMcAJxciqjWWx8sB">Ohad Levy</a></p>
+Open Source in Israel
+community
+case-study
+<p>So, you have an opensource project at github, now what?</p>
+<p>As an author of a successful open source project, I'll share tips and tricks on how to start and maintain an opensource community, best practices and common pitfalls.<br>We'll also discuss how does one makes a living from opensource :-) and reflect on why open sources is right for you!</p>
+</section>
+</div></main>
+<footer><div class="wrap">
+<p>This is an archive of Reversim Summit 2015. The event is over. There is no registration or login on this site.</p>
+<ul><li><a href="https://summit.reversim.com/">All Reversim Summits</a></li><li><a href="https://summit.reversim.com/contact/">Contact</a></li><li><a href="https://www.reversim.com/">Reversim podcast</a></li></ul>
+</div></footer>
+</body>
+</html>
